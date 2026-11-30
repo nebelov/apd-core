@@ -1,0 +1,19 @@
+---
+title: U.S. Online Marketplace Selling Fees
+homepage: https://sellersfees.com/data/csv/seller-fees-study.csv
+category: Economics
+description: Published seller fees modeled at three sale prices for 37 item types across 33 U.S. marketplaces. The 308 CSV rows include the category or plan, modeled fees and seller proceeds at $25, $100 and $200, omitted fees, source links and the date checked. The table uses hypothetical sales.
+keywords: online marketplaces, e-commerce, seller fees, retail economics, reselling
+temporal: '2026-11'
+spatial: United States
+access_level: public
+language: en
+license: https://creativecommons.org/licenses/by/4.0/
+publisher:
+  - name: SellersFees
+sources:
+  - name: Direct CSV
+    access_url: https://sellersfees.com/data/csv/seller-fees-study.csv
+references:
+  - title: Study methodology, field descriptions and attribution terms
+    reference: https://sellersfees.com/seller-fees-study/
